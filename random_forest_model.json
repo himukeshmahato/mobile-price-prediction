@@ -1,0 +1,11 @@
+{
+    "feature_importances": {
+        "RAM": 0.2400154569577916,
+        "ROM": 0.0619292685171555,
+        "Mobile_Size": 0.3729954695933651,
+        "Primary_Cam": 0.05709206113340743,
+        "Selfi_Cam": 0.2096979292446641,
+        "Battery_Power": 0.05826981455361621
+    },
+    "model_type": "RandomForestRegressor"
+}
